@@ -1,0 +1,5 @@
+LICENSE: TO BE DECIDED by the authors before release.
+
+Note: the simulated experiments use RoboDojo, whose README describes a
+"RoboDojo Non-Commercial Research License". Check the licenses of RoboDojo,
+OpenWAM, openpi (pi0.5) and Fast-WAM before redistributing anything derived from them.

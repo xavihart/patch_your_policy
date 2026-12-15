@@ -1,0 +1,30 @@
+{
+ "robodojo_task": "stack_blocks",
+ "step_lim": 550,
+ "eval_layouts": 55,
+ "trigger": {
+  "E": 1,
+  "S": 320
+ },
+ "precision_modes": [],
+ "patch_modes": [
+  "stall_no_stack",
+  "stall_third_block"
+ ],
+ "retime": {
+  "cap": 1,
+  "event_keep": 0
+ },
+ "precision_ft": {
+  "steps": 500,
+  "mix": {
+   "expert": 0.7,
+   "corrections": 0.3
+  }
+ },
+ "patch": {
+  "steps": 500,
+  "init": "base",
+  "reinit": true
+ }
+}

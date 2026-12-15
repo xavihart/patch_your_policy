@@ -1,0 +1,42 @@
+{
+ "robodojo_task": "fasten_screws",
+ "step_lim": 1900,
+ "eval_layouts": 55,
+ "trigger": {
+  "S": 600,
+  "H": 60
+ },
+ "precision_modes": [
+  "nut_held_off_axis"
+ ],
+ "patch_modes": [
+  "no_progress"
+ ],
+ "teacher": {
+  "nut_grasp_fix": true
+ },
+ "clips": {
+  "merge_approach_release": true,
+  "event_keep": 10,
+  "cap": 1
+ },
+ "runtime": {
+  "release_guard": true
+ },
+ "retime": {
+  "cap": 1,
+  "event_keep": 0
+ },
+ "precision_ft": {
+  "steps": 500,
+  "mix": {
+   "expert": 0.7,
+   "corrections": 0.3
+  }
+ },
+ "patch": {
+  "steps": 500,
+  "init": "base",
+  "reinit": true
+ }
+}

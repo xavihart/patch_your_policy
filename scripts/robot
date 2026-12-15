@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+"""Entry point placed on the agent's PATH: `robot ...` -> patchyourpolicy.agent.e2e.robot_cli."""
+import sys
+from patchyourpolicy.agent.e2e.robot_cli import main
+sys.exit(main())

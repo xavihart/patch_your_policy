@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+# never commit data, checkpoints or videos
+checkpoints/
+data/
+runs/
+outputs/
+*.ckpt
+*.pt
+*.safetensors
+*.hdf5
+*.h5
+*.mp4
+*.npy
+.env

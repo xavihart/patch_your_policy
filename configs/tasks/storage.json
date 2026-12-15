@@ -1,0 +1,33 @@
+{
+ "robodojo_task": "store_laptop_and_headphones",
+ "step_lim": 800,
+ "eval_layouts": 55,
+ "trigger": {
+  "E": 2,
+  "S": 800
+ },
+ "precision_modes": [
+  "laptop_tilted_at_rack",
+  "headset_held_over_stand"
+ ],
+ "patch_modes": [
+  "laptop_leaning_in_rack",
+  "headset_off_cradle"
+ ],
+ "retime": {
+  "cap": 1,
+  "event_keep": 0
+ },
+ "precision_ft": {
+  "steps": 500,
+  "mix": {
+   "expert": 0.7,
+   "corrections": 0.3
+  }
+ },
+ "patch": {
+  "steps": 500,
+  "init": "base",
+  "reinit": true
+ }
+}

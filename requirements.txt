@@ -1,0 +1,5 @@
+numpy>=1.24
+h5py>=3.8        # dataset export / retiming of hdf5 clips
+pillow>=9        # tiled observations for the end-to-end agent harness
+websockets>=11   # policy-server client
+pytest>=7        # tests

@@ -1,0 +1,29 @@
+{
+ "robodojo_task": "insert_tubes",
+ "step_lim": 500,
+ "eval_layouts": 55,
+ "trigger": {
+  "E": 1,
+  "S": 128
+ },
+ "precision_modes": [],
+ "patch_modes": [
+  "tube_not_seated"
+ ],
+ "retime": {
+  "cap": 1,
+  "event_keep": 0
+ },
+ "precision_ft": {
+  "steps": 500,
+  "mix": {
+   "expert": 0.7,
+   "corrections": 0.3
+  }
+ },
+ "patch": {
+  "steps": 500,
+  "init": "base",
+  "reinit": true
+ }
+}

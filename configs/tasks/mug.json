@@ -1,0 +1,31 @@
+{
+ "robodojo_task": "hang_mug_single",
+ "step_lim": 500,
+ "eval_layouts": 30,
+ "trigger": {
+  "E": 1,
+  "S": 100
+ },
+ "precision_modes": [],
+ "patch_modes": [
+  "mug_released_short",
+  "mug_not_hung"
+ ],
+ "notes": "failure-only triggers",
+ "retime": {
+  "cap": 1,
+  "event_keep": 0
+ },
+ "precision_ft": {
+  "steps": 500,
+  "mix": {
+   "expert": 0.7,
+   "corrections": 0.3
+  }
+ },
+ "patch": {
+  "steps": 500,
+  "init": "base",
+  "reinit": true
+ }
+}
