@@ -1,17 +1,34 @@
 __pycache__/
-*.pyc
+*.py[cod]
 *.egg-info/
 .pytest_cache/
-# never commit data, checkpoints or videos
-checkpoints/
-data/
-runs/
-outputs/
+dist/
+build/
+
+# Root-level artifact directories (leading slash preserves patchyourpolicy/data/)
+/checkpoints/
+/data/
+/runs/
+/outputs/
+/traces/
+
+# Never commit model weights, rollout datasets, or videos
 *.ckpt
 *.pt
+*.pth
 *.safetensors
 *.hdf5
 *.h5
 *.mp4
 *.npy
+
+# Policy guardrails: never commit LLM-generated traces or unapproved model artifacts
+*opus*
+*claude*
+*pi05*
+*pi0.5*
+*openpi*
+tool_calls.jsonl
+labels.json
+canon.json
 .env

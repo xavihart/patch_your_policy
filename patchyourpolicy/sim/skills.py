@@ -166,9 +166,15 @@ class Skills:
             table = np.load(path, allow_pickle=True).item()
             if asset in table:
                 return table[asset]
-        return np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                    "headset_alpha_grasp.npy" if label == "headset" else "laptop_alpha_grasp.npy"),
-                       allow_pickle=True).item()
+        _DEFAULT_HEADSET_GRASP = {
+            "left":  [-0.04651, -0.13339, -0.05750,  0.01727, -0.88841, -0.45142,  0.99602,  0.00433, 0.00501,  0.00284, -0.45497, 0.87793],
+            "right": [ 0.10319, -0.13626,  0.04328, -0.08345, -0.93617, -0.07509,  0.94433, -0.06943, 0.23800, -0.27559, -0.00697, 0.89334],
+        }
+        _DEFAULT_LAPTOP_GRASP = {
+            "right": [ 0.00390,  0.22870,  0.00010, -0.04540,  0.00030, -0.99570, -0.99480, -0.00980, 0.04440, -0.00990,  0.99970, 0.00030],
+        }
+        src = _DEFAULT_HEADSET_GRASP if label == "headset" else _DEFAULT_LAPTOP_GRASP
+        return {k: np.asarray(v, dtype=float) for k, v in src.items()}
 
     def ik_ok(self, arm, pose, tries=3):
         """IK feasibility (the solver is randomly seeded: retry before declaring a pose unreachable)."""

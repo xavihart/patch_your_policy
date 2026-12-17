@@ -1,6 +1,6 @@
 """Generic policy-server client (host/port). The protocol is a JSON message per step over a websocket:
   request  {"observation": {...}, "prompt": "..."}       response {"actions": [[...], ...]}   (an action chunk)
-Use it for the base policy and the patch policy servers (e.g. the RoboDojo / XPolicyLab policy servers of OpenWAM or openpi).
+Use it for the base policy and the patch policy servers (e.g. the RoboDojo / XPolicyLab policy servers of OpenWAM or Fast-WAM).
 Chunks are executed open-loop for `replan` steps (OpenWAM-alpha: 8 actions per call)."""
 from __future__ import annotations
 

@@ -1,0 +1,19 @@
+{
+  "task": "lego_real",
+  "robot": "franka_droid",
+  "model_family": "fastwam",
+  "trigger": {
+    "stall_seconds": 30.0,
+    "perception": ["instance_segmentation", "6dof_tracking", "gripper_torque"]
+  },
+  "precision_modes": ["block_alignment"],
+  "patch_modes": ["lego_stall", "lego_air_grasp", "lego_fell_off"],
+  "precision_ft": {
+    "steps": 500,
+    "mix": {"expert": 0.7, "corrections": 0.3}
+  },
+  "patch": {
+    "steps": 1000,
+    "init": "base"
+  }
+}

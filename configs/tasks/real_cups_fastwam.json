@@ -1,0 +1,19 @@
+{
+  "task": "cups_real",
+  "robot": "franka_droid",
+  "model_family": "fastwam",
+  "trigger": {
+    "tilt_deg": 45.0,
+    "perception": ["instance_segmentation", "6dof_tracking", "gripper_state"]
+  },
+  "precision_modes": [],
+  "patch_modes": ["toppled_cup"],
+  "precision_ft": {
+    "steps": 500,
+    "mix": {"expert": 0.7, "corrections": 0.3}
+  },
+  "patch": {
+    "steps": 1000,
+    "init": "base"
+  }
+}

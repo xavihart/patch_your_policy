@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "patchyourpolicy"
 version = "0.1.0"
-description = "Patch Your Policy: from failure diagnosis to robot policy improvement with coding agents"
+description = "Patch Your Policy: From Failure Diagnosis to Robot Policy Improvement with Coding Agents"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24"]
@@ -19,9 +19,12 @@ pyp-discover = "patchyourpolicy.agent.discover:main"
 pyp-retime = "patchyourpolicy.data.retime:main"
 pyp-replay = "patchyourpolicy.eval.replay:main"
 pyp-run = "patchyourpolicy.runner.local:main"
+pyp-train = "patchyourpolicy.train.launch:main"
+pyp-stage-ckpts = "patchyourpolicy.train.checkpoints:main"
 
 [tool.setuptools.packages.find]
 include = ["patchyourpolicy*"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]
 testpaths = ["tests"]

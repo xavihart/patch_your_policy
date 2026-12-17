@@ -1,0 +1,90 @@
+{
+  "policy": {
+    "allowed_families": ["openwam_alpha", "fastwam"],
+    "prohibited_families": ["pi0.5", "openpi"],
+    "prohibited_data_sources": ["opus_5_5_traces", "claude_e2e_rollouts", "llm_raw_transcripts"]
+  },
+  "checkpoints": [
+    {
+      "id": "openwam-alpha-storage-base",
+      "family": "openwam_alpha",
+      "task": "storage",
+      "role": "base",
+      "held_out_success_pct": 49,
+      "local_subdir": "RoboDojo-storeexpS-s500",
+      "data_provenance": "100 RoboDojo expert demonstrations"
+    },
+    {
+      "id": "openwam-alpha-storage-precision-ft",
+      "family": "openwam_alpha",
+      "task": "storage",
+      "role": "precision_ft_base",
+      "held_out_success_pct": 64,
+      "local_subdir": "RoboDojo-storeaccrt1029-s500",
+      "data_provenance": "70% RoboDojo expert demos + 30% kinematic-primitive correction clips (arc-length retimed)"
+    },
+    {
+      "id": "openwam-alpha-storage-patch",
+      "family": "openwam_alpha",
+      "task": "storage",
+      "role": "patch_policy",
+      "held_out_success_pct": 73,
+      "local_subdir": "RoboDojo-storepatchv2rt1029-s500",
+      "data_provenance": "Kinematic-primitive recovery clips (arc-length retimed)"
+    },
+    {
+      "id": "openwam-alpha-stack-patch",
+      "family": "openwam_alpha",
+      "task": "stack",
+      "role": "patch_policy",
+      "held_out_success_pct": 78,
+      "local_subdir": "RoboDojo-ritpstk1113h-s3000",
+      "data_provenance": "Re-initialized kinematic-primitive unit clips (arc-length retimed)"
+    },
+    {
+      "id": "openwam-alpha-mug-patch",
+      "family": "openwam_alpha",
+      "task": "mug",
+      "role": "patch_policy",
+      "held_out_success_pct": 80,
+      "local_subdir": "RoboDojo-hmspatchv2g-s3000",
+      "data_provenance": "Re-initialized kinematic-primitive unit clips (arc-length retimed)"
+    },
+    {
+      "id": "openwam-alpha-insert-patch",
+      "family": "openwam_alpha",
+      "task": "insert",
+      "role": "patch_policy",
+      "held_out_success_pct": 45,
+      "local_subdir": "RoboDojo-pv2insub1122b-s3000",
+      "data_provenance": "Re-initialized kinematic-primitive sub-unit clips (arc-length retimed)"
+    },
+    {
+      "id": "openwam-alpha-screws-patch",
+      "family": "openwam_alpha",
+      "task": "screws",
+      "role": "patch_policy",
+      "held_out_success_pct": 36,
+      "local_subdir": "RoboDojo-pv2fssub1118c-s3000",
+      "data_provenance": "Re-initialized kinematic-primitive sub-unit clips (arc-length retimed)"
+    },
+    {
+      "id": "fastwam-real-cups-patch",
+      "family": "fastwam",
+      "task": "cups_real",
+      "role": "patch_policy",
+      "held_out_success_pct": 67,
+      "local_subdir": "fastwam-cups-patch",
+      "data_provenance": "Human-teleoperated & kinematic Franka DROID recovery demonstrations"
+    },
+    {
+      "id": "fastwam-real-lego-precision-and-patch",
+      "family": "fastwam",
+      "task": "lego_real",
+      "role": "precision_ft_and_patch",
+      "held_out_success_pct": 80,
+      "local_subdir": "fastwam-lego-patch",
+      "data_provenance": "Human-teleoperated & kinematic Franka DROID demonstrations"
+    }
+  ]
+}

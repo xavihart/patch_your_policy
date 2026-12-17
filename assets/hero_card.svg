@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 248" role="img" aria-label="Patch Your Policy TL;DR and Headline Gains">
+  <defs>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066DC"/>
+      <stop offset="50%" stop-color="#6336CF"/>
+      <stop offset="100%" stop-color="#0A7546"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Pure-White Card -->
+  <rect x="8" y="6" width="1044" height="232" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <rect x="32" y="6" width="996" height="3.5" rx="1.75" fill="url(#accentBar)"/>
+
+  <!-- TL;DR Row -->
+  <rect x="32" y="28" width="66" height="26" rx="13" fill="#0F172A"/>
+  <text x="65" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">TL;DR</text>
+
+  <text x="112" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" fill="#1E293B">
+    An offline <tspan fill="#6336CF" font-weight="700">coding agent</tspan> diagnoses policy failures, writes <tspan font-weight="700">trigger / repair / done</tspan> programs, and patches the base policy via
+  </text>
+  <text x="112" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" fill="#1E293B">
+    <tspan fill="#0A7546" font-weight="700">precision fine-tuning of the base</tspan> (in-hand errors) + a triggered <tspan fill="#0066DC" font-weight="700">patch policy</tspan> (post-release recoveries) — <tspan fill="#D64227" font-weight="700">0 LLM at test time</tspan>.
+  </text>
+
+  <line x1="32" y1="88" x2="1028" y2="88" stroke="#E8EDF5" stroke-width="1.2"/>
+
+  <!-- 4 Website-Style KPI Cards (OpenWAM-alpha & Fast-WAM!) -->
+  <!-- Card 1 -->
+  <g transform="translate(32, 104)">
+    <rect width="237" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#64748B">SIM · STORAGE</text>
+    <rect x="172" y="13" width="49" height="22" rx="11" fill="#E3F6EC"/>
+    <text x="196.5" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" fill="#0A7546">+24%</text>
+    <text x="18" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="28" font-weight="800" fill="#0F172A">49% &#8594; <tspan fill="#0066DC">73%</tspan></text>
+    <text x="18" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">OpenWAM-&#945; · Held-Out</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(285, 104)">
+    <rect width="237" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#64748B">SIM · 5-TASK MEAN</text>
+    <rect x="172" y="13" width="49" height="22" rx="11" fill="#E3F6EC"/>
+    <text x="196.5" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" fill="#0A7546">+19%</text>
+    <text x="18" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="28" font-weight="800" fill="#0F172A">41% &#8594; <tspan fill="#0066DC">60%</tspan></text>
+    <text x="18" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">OpenWAM-&#945; · RoboDojo</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(538, 104)">
+    <rect width="237" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#64748B">REAL · STACK CUPS</text>
+    <rect x="172" y="13" width="49" height="22" rx="11" fill="#E3F6EC"/>
+    <text x="196.5" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" fill="#0A7546">+42%</text>
+    <text x="18" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="28" font-weight="800" fill="#0F172A">25% &#8594; <tspan fill="#0A7546">67%</tspan></text>
+    <text x="18" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Fast-WAM · Franka DROID</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(791, 104)">
+    <rect width="237" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#64748B">REAL · STACK LEGO</text>
+    <rect x="172" y="13" width="49" height="22" rx="11" fill="#E3F6EC"/>
+    <text x="196.5" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" fill="#0A7546">+55%</text>
+    <text x="18" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="28" font-weight="800" fill="#0F172A">25% &#8594; <tspan fill="#0A7546">80%</tspan></text>
+    <text x="18" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Fast-WAM · Franka DROID</text>
+  </g>
+</svg>
