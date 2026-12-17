@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 74" role="img" aria-label="Georgia Tech GT logo">
+  <g transform="translate(3, 3)">
+    <!-- Bold chamfered athletic G in Tech Gold (#B3A369) -->
+    <!-- Outer perimeter with crisp 45-deg athletic bevels and top-right serif drop -->
+    <path fill="#B3A369" d="
+      M 11,0 L 58,0 L 66,8 L 66,20 L 52,20 L 52,12 L 15,12 L 15,44 L 52,44 L 52,33 L 38,33 L 38,22 L 66,22 L 66,48 L 58,56 L 11,56 L 0,45 L 0,11 Z
+    "/>
+    <!-- Tight knockout halo around the interlocking T (uses stroke so the gap is razor-even ~3.5px) -->
+    <path fill="var(--logo-cutout, #FAF9F6)" stroke="var(--logo-cutout, #FAF9F6)" stroke-width="6.5" stroke-linejoin="miter" d="
+      M 42,18 L 101,18 L 101,34 L 90,34 L 90,29 L 78,29 L 78,56 L 85,56 L 85,67 L 57,67 L 57,56 L 64,56 L 64,29 L 53,29 L 53,34 L 42,34 Z
+    "/>
+    <!-- Bold slab-serif T in Tech Gold (#B3A369) -->
+    <path fill="#B3A369" d="
+      M 42,18 L 101,18 L 101,34 L 90,34 L 90,29 L 78,29 L 78,56 L 85,56 L 85,67 L 57,67 L 57,56 L 64,56 L 64,29 L 53,29 L 53,34 L 42,34 Z
+    "/>
+  </g>
+</svg>
