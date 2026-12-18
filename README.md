@@ -3,10 +3,10 @@
 # Patch Your Policy
 ### From Failure Diagnosis to Robot Policy Improvement with Coding Agents
 
-[**Haotian Xue**](https://xavihart.github.io)<sup>1,3,*</sup> &nbsp;·&nbsp; **Zeqi Gu**<sup>1</sup> &nbsp;·&nbsp; **Xiaodong Wang**<sup>2</sup> &nbsp;·&nbsp; **Jia-Wei Liu**<sup>1,†</sup>
+[**Haotian Xue**](https://xavihart.github.io/)<sup>1,3,*</sup> &nbsp;·&nbsp; [**Zeqi Gu**](https://www.cs.cornell.edu/~zeqigu/)<sup>1</sup> &nbsp;·&nbsp; [**Xiaodong Wang**](https://www.linkedin.com/in/xiaodong-wang-70b521162/)<sup>2</sup> &nbsp;·&nbsp; [**Jia-Wei Liu**](https://jia-wei-liu.github.io/)<sup>1,†</sup>
 
 <sup>1</sup>Meta Reality Labs Research &nbsp;&nbsp;·&nbsp;&nbsp; <sup>2</sup>Meta FAIR &nbsp;&nbsp;·&nbsp;&nbsp; <sup>3</sup>Georgia Institute of Technology  
-<sub><sup>*</sup>Work done during an internship at Meta &nbsp;·&nbsp; <sup>†</sup>Corresponding author (<code>jiawliu@meta.com</code>)</sub>
+<sub><sup>*</sup>Work done during an internship at Meta &nbsp;·&nbsp; <sup>†</sup>Corresponding author</sub>
 
 <br/>
 
