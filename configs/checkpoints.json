@@ -1,90 +1,54 @@
 {
+  "license": "CC-BY-NC-4.0",
+  "hf_repo": "facebook/patch-your-policy",
   "policy": {
-    "allowed_families": ["openwam_alpha", "fastwam"],
-    "prohibited_families": ["pi0.5", "openpi"],
-    "prohibited_data_sources": ["opus_5_5_traces", "claude_e2e_rollouts", "llm_raw_transcripts"]
+    "released_checkpoint_families": ["pi05"],
+    "external_only_dependencies": [
+      "https://github.com/robodojo-benchmark/RoboDojo",
+      "https://github.com/Physical-Intelligence/openpi",
+      "https://github.com/OpenWAM-Official/OpenWAM",
+      "https://github.com/yuantianyuan01/FastWAM"
+    ],
+    "excluded_artifacts": [
+      "llm_e2e_traces"
+    ]
   },
   "checkpoints": [
-    {
-      "id": "openwam-alpha-storage-base",
-      "family": "openwam_alpha",
-      "task": "storage",
-      "role": "base",
-      "held_out_success_pct": 49,
-      "local_subdir": "RoboDojo-storeexpS-s500",
-      "data_provenance": "100 RoboDojo expert demonstrations"
-    },
-    {
-      "id": "openwam-alpha-storage-precision-ft",
-      "family": "openwam_alpha",
-      "task": "storage",
-      "role": "precision_ft_base",
-      "held_out_success_pct": 64,
-      "local_subdir": "RoboDojo-storeaccrt1029-s500",
-      "data_provenance": "70% RoboDojo expert demos + 30% kinematic-primitive correction clips (arc-length retimed)"
-    },
-    {
-      "id": "openwam-alpha-storage-patch",
-      "family": "openwam_alpha",
-      "task": "storage",
-      "role": "patch_policy",
-      "held_out_success_pct": 73,
-      "local_subdir": "RoboDojo-storepatchv2rt1029-s500",
-      "data_provenance": "Kinematic-primitive recovery clips (arc-length retimed)"
-    },
-    {
-      "id": "openwam-alpha-stack-patch",
-      "family": "openwam_alpha",
-      "task": "stack",
-      "role": "patch_policy",
-      "held_out_success_pct": 78,
-      "local_subdir": "RoboDojo-ritpstk1113h-s3000",
-      "data_provenance": "Re-initialized kinematic-primitive unit clips (arc-length retimed)"
-    },
-    {
-      "id": "openwam-alpha-mug-patch",
-      "family": "openwam_alpha",
-      "task": "mug",
-      "role": "patch_policy",
-      "held_out_success_pct": 80,
-      "local_subdir": "RoboDojo-hmspatchv2g-s3000",
-      "data_provenance": "Re-initialized kinematic-primitive unit clips (arc-length retimed)"
-    },
-    {
-      "id": "openwam-alpha-insert-patch",
-      "family": "openwam_alpha",
-      "task": "insert",
-      "role": "patch_policy",
-      "held_out_success_pct": 45,
-      "local_subdir": "RoboDojo-pv2insub1122b-s3000",
-      "data_provenance": "Re-initialized kinematic-primitive sub-unit clips (arc-length retimed)"
-    },
-    {
-      "id": "openwam-alpha-screws-patch",
-      "family": "openwam_alpha",
-      "task": "screws",
-      "role": "patch_policy",
-      "held_out_success_pct": 36,
-      "local_subdir": "RoboDojo-pv2fssub1118c-s3000",
-      "data_provenance": "Re-initialized kinematic-primitive sub-unit clips (arc-length retimed)"
-    },
-    {
-      "id": "fastwam-real-cups-patch",
-      "family": "fastwam",
-      "task": "cups_real",
-      "role": "patch_policy",
-      "held_out_success_pct": 67,
-      "local_subdir": "fastwam-cups-patch",
-      "data_provenance": "Human-teleoperated & kinematic Franka DROID recovery demonstrations"
-    },
-    {
-      "id": "fastwam-real-lego-precision-and-patch",
-      "family": "fastwam",
-      "task": "lego_real",
-      "role": "precision_ft_and_patch",
-      "held_out_success_pct": 80,
-      "local_subdir": "fastwam-lego-patch",
-      "data_provenance": "Human-teleoperated & kinematic Franka DROID demonstrations"
-    }
+    {"id": "pi05-storage-base",         "family": "pi05",          "task": "storage", "role": "base",         "subpath": "pi05/storage/base",                 "held_out_success_pct": 10, "public_release": true},
+    {"id": "pi05-storage-precision-ft", "family": "pi05",          "task": "storage", "role": "precision_ft", "subpath": "pi05/storage/precision_ft",         "held_out_success_pct": 36, "public_release": true},
+    {"id": "pi05-storage-patch",        "family": "pi05",          "task": "storage", "role": "patch",        "subpath": "pi05/storage/patch",                "held_out_success_pct": 40, "public_release": true},
+
+    {"id": "pi05-stack-base",           "family": "pi05",          "task": "stack",   "role": "base",         "subpath": "pi05/stack/base",                   "held_out_success_pct": 4,  "public_release": true},
+    {"id": "pi05-stack-precision-ft",   "family": "pi05",          "task": "stack",   "role": "precision_ft", "subpath": "pi05/stack/precision_ft",           "held_out_success_pct": 2,  "public_release": true},
+
+    {"id": "pi05-mug-base",             "family": "pi05",          "task": "mug",     "role": "base",         "subpath": "pi05/mug/base",                     "held_out_success_pct": 23, "public_release": true},
+    {"id": "pi05-mug-precision-ft",     "family": "pi05",          "task": "mug",     "role": "precision_ft", "subpath": "pi05/mug/precision_ft",             "held_out_success_pct": 10, "public_release": true},
+    {"id": "pi05-mug-patch",            "family": "pi05",          "task": "mug",     "role": "patch",        "subpath": "pi05/mug/patch",                    "held_out_success_pct": 63, "public_release": true},
+
+    {"id": "pi05-insert-base",          "family": "pi05",          "task": "insert",  "role": "base",         "subpath": "pi05/insert/base",                  "held_out_success_pct": 2,  "public_release": true},
+    {"id": "pi05-insert-precision-ft",  "family": "pi05",          "task": "insert",  "role": "precision_ft", "subpath": "pi05/insert/precision_ft",          "held_out_success_pct": 2,  "public_release": true},
+
+    {"id": "pi05-screws-base",          "family": "pi05",          "task": "screws",  "role": "base",         "subpath": "pi05/screws/base",                  "held_out_success_pct": 0,  "public_release": true},
+    {"id": "pi05-screws-precision-ft",  "family": "pi05",          "task": "screws",  "role": "precision_ft", "subpath": "pi05/screws/precision_ft",          "held_out_success_pct": 4,  "public_release": true},
+
+    {"id": "openwam-storage-base",      "family": "openwam_alpha", "task": "storage", "role": "base",         "subpath": "openwam_alpha/storage/base",        "held_out_success_pct": 49, "public_release": false},
+    {"id": "openwam-storage-prec-ft",   "family": "openwam_alpha", "task": "storage", "role": "precision_ft", "subpath": "openwam_alpha/storage/precision_ft","held_out_success_pct": 64, "public_release": false},
+    {"id": "openwam-storage-patch",     "family": "openwam_alpha", "task": "storage", "role": "patch",        "subpath": "openwam_alpha/storage/patch",       "held_out_success_pct": 73, "public_release": false},
+
+    {"id": "openwam-stack-base",        "family": "openwam_alpha", "task": "stack",   "role": "base",         "subpath": "openwam_alpha/stack/base",          "held_out_success_pct": 49, "public_release": false},
+    {"id": "openwam-stack-prec-ft",     "family": "openwam_alpha", "task": "stack",   "role": "precision_ft", "subpath": "openwam_alpha/stack/precision_ft",  "held_out_success_pct": 53, "public_release": false},
+    {"id": "openwam-stack-patch",       "family": "openwam_alpha", "task": "stack",   "role": "patch",        "subpath": "openwam_alpha/stack/patch",         "held_out_success_pct": 78, "public_release": false},
+
+    {"id": "openwam-mug-base",          "family": "openwam_alpha", "task": "mug",     "role": "base",         "subpath": "openwam_alpha/mug/base",            "held_out_success_pct": 67, "public_release": false},
+    {"id": "openwam-mug-prec-ft",       "family": "openwam_alpha", "task": "mug",     "role": "precision_ft", "subpath": "openwam_alpha/mug/precision_ft",    "held_out_success_pct": 60, "public_release": false},
+    {"id": "openwam-mug-patch",         "family": "openwam_alpha", "task": "mug",     "role": "patch",        "subpath": "openwam_alpha/mug/patch",           "held_out_success_pct": 80, "public_release": false},
+
+    {"id": "openwam-insert-base",       "family": "openwam_alpha", "task": "insert",  "role": "base",         "subpath": "openwam_alpha/insert/base",         "held_out_success_pct": 35, "public_release": false},
+    {"id": "openwam-insert-prec-ft",    "family": "openwam_alpha", "task": "insert",  "role": "precision_ft", "subpath": "openwam_alpha/insert/precision_ft", "held_out_success_pct": 25, "public_release": false},
+    {"id": "openwam-insert-patch",      "family": "openwam_alpha", "task": "insert",  "role": "patch",        "subpath": "openwam_alpha/insert/patch",        "held_out_success_pct": 45, "public_release": false},
+
+    {"id": "openwam-screws-base",       "family": "openwam_alpha", "task": "screws",  "role": "base",         "subpath": "openwam_alpha/screws/base",         "held_out_success_pct": 5,  "public_release": false},
+    {"id": "openwam-screws-prec-ft",    "family": "openwam_alpha", "task": "screws",  "role": "precision_ft", "subpath": "openwam_alpha/screws/precision_ft", "held_out_success_pct": 2,  "public_release": false},
+    {"id": "openwam-screws-patch",      "family": "openwam_alpha", "task": "screws",  "role": "patch",        "subpath": "openwam_alpha/screws/patch",        "held_out_success_pct": 36, "public_release": false}
   ]
 }

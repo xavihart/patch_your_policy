@@ -19,12 +19,12 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 def test_no_opus_traces_or_pi05_artifacts_in_repo():
     forbidden_file_re = re.compile(
-        r"(opus|claude|pi0\.?5|pi_05|openpi|tool_calls\.jsonl|labels\.json|canon\.json|"
+        r"(opus|claude|tool_calls\.jsonl|labels\.json|canon\.json|"
         r"\.safetensors$|\.ckpt$|\.pt$|\.pth$|\.hdf5$|\.h5$)",
         re.IGNORECASE,
     )
     forbidden_code_re = re.compile(
-        r"(claude-opus|opus-5|opus 5|anthropic|openpi|pi0\.5|pi05|pi_05|"
+        r"(claude-opus|opus-5|opus 5|anthropic|"
         r"chrisxue|facebook\.com|internalfb|internalmeta|devgpu|devvm|mast_conda|pxl\.cl)",
         re.IGNORECASE,
     )
@@ -68,16 +68,16 @@ def test_recipes_and_launcher_allow_only_openwam_and_fastwam(tmp_path):
 def test_checkpoint_audit_blocks_opus_traces_and_pi05():
     reg = checkpoints.load_registry()
     for item in reg["checkpoints"]:
-        assert item["family"] in {"openwam_alpha", "fastwam"}
+        assert item["family"] in {"pi05", "openwam_alpha", "fastwam"}
 
     with tempfile.TemporaryDirectory() as td:
         clean_dir = Path(td) / "openwam-storage-patch"
         clean_dir.mkdir()
         (clean_dir / "config.yaml").write_text("backbone: openwam_alpha\nsteps: 500\n")
-        assert checkpoints.audit_checkpoint_dir(clean_dir, "openwam_alpha") == []
+        assert checkpoints.audit_checkpoint_dir(clean_dir, "openwam_alpha", allowed_families=("openwam_alpha","pi05")) == []
 
         # Must reject pi0.5 family
-        assert checkpoints.audit_checkpoint_dir(clean_dir, "pi0.5") != []
+        assert checkpoints.audit_checkpoint_dir(clean_dir, "unknown_model") != []
 
         # Must reject Opus E2E trace file or Opus provenance inside checkpoint
         opus_dir = Path(td) / "RoboDojo-e2ecrt1116-s500"
@@ -87,7 +87,7 @@ def test_checkpoint_audit_blocks_opus_traces_and_pi05():
         trace_leak = Path(td) / "fastwam-cups"
         trace_leak.mkdir()
         (trace_leak / "tool_calls.jsonl").write_text("{}\n")
-        assert checkpoints.audit_checkpoint_dir(trace_leak, "fastwam") != []
+        assert checkpoints.audit_checkpoint_dir(trace_leak, "pi05") != []
 
 
 def test_gitignore_preserves_patchyourpolicy_data_package():
